@@ -37,3 +37,8 @@ RDEPEND="$(python_gen_cond_dep '
 
 distutils_enable_tests pytest
 distutils_enable_sphinx docs dev-python/sphinx-rtd-theme
+
+src_prepare() {
+	default
+	touch Readme.md || die
+}
