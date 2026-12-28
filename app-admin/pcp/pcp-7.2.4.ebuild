@@ -74,10 +74,6 @@ BDEPEND="
 	X? ( x11-misc/makedepend )
 "
 
-PATCHES=(
-	"${FILESDIR}/${PN}-missing-sys-stat-include.patch"
-)
-
 src_prepare() {
 	default
 	eautoreconf
